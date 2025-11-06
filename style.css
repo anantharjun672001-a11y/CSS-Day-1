@@ -1,3 +1,30 @@
-h1{
-    color:aqua !important;
+/*:root{
+
+    --orange-color:#2b2b2b;
+    --grey-color:#2b2b;
+
+}
+*{
+    background-color:cadetblue;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+}
+.clr{
+    color:var(--orange-color);
+}
+#four{
+    color:var(--grey-color);
+}*/
+a:link{
+    color:antiquewhite;
+}
+a:active{
+    color: aquamarine;
+}
+a:hover{
+    color: blue;
+}
+a:visited{
+    color: brown;
 }
